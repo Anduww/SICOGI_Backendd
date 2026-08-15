@@ -1,0 +1,11 @@
+EVIDENCIA DE DESEMPEÑO: GA7-220501096-AA3-EV01
+Codificación de módulos del software Stand alone, web y móvil de acuerdo al proyecto a desarrollar.
+
+Aprendiz: Wilmer Andrés Madroñero López
+Proyecto: SICOGI
+Tecnologías empleadas: Java (Spring Boot) / Supabase Integration
+
+Enlace al repositorio de control de versiones (GitHub / GitLab):
+https://github.com/WilmerMadronero/SICOGI-modulo-java
+
+Nota: El proyecto fue desarrollado aplicando control de versiones Git, respetando los diagramas de clases e historias de usuario previamente redactados para el proyecto SICOGI.
